@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/
+jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("#firstclass").click(function(){
+    $("#myclass").hide();
+    $("#firstclass").hide();
+  });
+ 
+   
+  $("#hideBtn").click(function(){ $("#box").hide("slow"); });
+  $("#showBtn").click(function(){ $("#box").show("fast");  });
+  $("#toggleBtn").click(function(){ $("#box").toggle();      });
+ 
+  $("#out").click(function(){ $("#box").fadeOut("slow");  });
+  $("#in").click(function(){  $("#box").fadeIn("slow");   });
+  $("#tog").click(function(){ $("#box").fadeToggle();     });
+ 
+  $("#up").click(function(){   $("#box").slideUp("slow");   });
+  $("#down").click(function(){ $("#box").slideDown("slow"); });
+  $("#togUD").click(function(){  $("#box").slideToggle();     });
+ 
+  $("#go").click(function(){
+    $("#box").animate({
+      left: "250px",
+      width: "200px",
+      opacity: 0.5
+    }, 1500);   // speed in milliseconds
+  });
+ 
+ 
+ 
+});
+</script>
+</head>
+<body>
+ 
+ 
+<div id="box" style="background-color: blue; ">
+    <p id="firstclass">If you click on me, I will disappear.</p>
+<p id="myclass">Click me away!</p>
+<p>Click me too!</p>
+</div>
+<h1> hide and show</h1>
+<div>
+<button id="hideBtn"  > click to hide</button>
+<button id="showBtn"  > click to show</button>
+<button id="toggleBtn"  > click to show and hide</button>
+</div>
+<h1> fade in fade out</h1>
+<div>
+<button id="out"  > click to fade out</button>
+<button id="in"  > click to fade in</button>
+<button id="tog"  > click to toggle</button>
+</div>
+<h1> slide up and slide down</h1>
+<div>
+<button id="up"  > click to slide up</button>
+<button id="down"  > click to slide down</button>
+<button id="togUD"  > click to toggle slide</button>
+</div>
+ 
+ 
+<div>
+    <button id="go"  > go</button>
+    </div>
+</body>
+</html>
+ 
+ 
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/
+jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("#firstclass").click(function(){
+    $("#myclass").hide();
+    $("#firstclass").hide();
+  });
+ 
+   
+  $("#start").click(function(){ $("#box").animate({left:"300px"}, 3000); });
+  $("#stop").click(function(){ $("#box").stop();   // stop right now
+  });
+ 
+ 
+ 
+ 
+});
+</script>
+</head>
+<body>
+ 
+ 
+<div id="box" style="background-color: blue; position:relative; width:500px;">
+    <p id="firstclass">If you click on me, I will disappear.</p>
+<p id="myclass">Click me away!</p>
+<p>Click me too!</p>
+</div>
+ 
+ 
+<h1> hide and show</h1>
+<div>
+<button id="start"  > start</button>
+<button id="stop"  > stop</button>
+ 
+ 
+ 
+ 
+ 
+ 
+</body>
+</html>
+ 
+ 
